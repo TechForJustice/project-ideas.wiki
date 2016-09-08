@@ -20,9 +20,10 @@ If you would like to contribute or track progress in real time, please make a pu
 * What is working about this solution and what is not? 
 
 **WHO YOU ARE HELPING:**
-**Community Members:** Low-income individuals who need legal support and other resource help for problems such as domestic violence, consumer debt, evictions, foreclosures and access to government benefits.  
-**Legal Aid offices **that aim to provide free legal help, but are overburdened by expensive and time consuming grant reporting processes.
-**Legal Advocates **who aim to find new ways to support these communities.
+
+* Community Members: Low-income individuals who need legal support and other resource help for problems such as domestic violence, consumer debt, evictions, foreclosures and access to government benefits.  
+* Legal Aid offices that aim to provide free legal help, but are overburdened by expensive and time consuming grant reporting processes.
+* Legal Advocates who aim to find new ways to support these communities.
 
 **CREATING A DESIGN FOR COMMUNITY COLLABORATION:**
 A hackathon isn’t just about technology, but ultimately hacking the system. In order to create holistic support systems and lasting solutions, entire communities surrounding these problems must be identified and mobilize. 
