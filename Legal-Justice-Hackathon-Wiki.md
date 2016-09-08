@@ -1,7 +1,6 @@
 ## PROBLEM SETS AND SOLUTION DESIGN
 
-_A New Mexico Legal Aid Initiative _
-_with  support of Legal Services Corporation Technology Innovation Grant_
+_A New Mexico Legal Aid Initiative with  support of Legal Services Corporation Technology Innovation Grant_
                                                                               
 
 **THE GOAL OF THIS DOCUMENT**: Collaboration for use as a foundation for event design, participation, and expert recruitment.
