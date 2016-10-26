@@ -102,7 +102,8 @@ Examples of data include gender, race, age demographics, geographic data, court 
 **Nonprofits**
 * Opportunity to create and access solutions that will help their community
 * Easier grant reporting processes
-* Debt Collection Agencies 
+
+**Debt Collection Agencies**
 * Improved practices
 
 **Domestic Violence Shelters and Advocates**
