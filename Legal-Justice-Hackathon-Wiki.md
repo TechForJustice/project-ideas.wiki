@@ -137,7 +137,8 @@ Examples of data include gender, race, age demographics, geographic data, court 
 
 **Courts**
 * Preventative tools that can be utilized to reduce the the docket load for judges and prosecutors
-* Healthcare Providers
+
+**Healthcare Providers**
 * Self-help resources that can be provided to client/patients when patients are hesitant to report domestic violence
 * HIPAA compliant anonymous data reporting for aggregation purposes only
 
