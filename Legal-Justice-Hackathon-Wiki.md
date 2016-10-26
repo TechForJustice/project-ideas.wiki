@@ -104,7 +104,8 @@ Examples of data include gender, race, age demographics, geographic data, court 
 * Easier grant reporting processes
 * Debt Collection Agencies 
 * Improved practices
-* Domestic Violence Shelters and Advocates:
+
+**Domestic Violence Shelters and Advocates**
 * Increased financial support from new parties
 * Increased food and necessities
 * Increased childcare staffing opportunities
