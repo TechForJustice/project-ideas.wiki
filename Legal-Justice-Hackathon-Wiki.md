@@ -98,7 +98,8 @@ Examples of data include gender, race, age demographics, geographic data, court 
 * Financial security
 * Better preparation for court proceedings and improved connection to legal help
 * Opportunity to help others avoid abusive cycles
-* Nonprofits
+
+Nonprofits
 * Opportunity to create and access solutions that will help their community
 * Easier grant reporting processes
 * Debt Collection Agencies 
