@@ -7,9 +7,9 @@ If you would like to contribute or track progress in real time, please leave us 
 
 **WHAT ARE PROBLEM SETS?** Problem sets identify and explain specific issues that participants will seek to solve. Problem sets are important because they help attendees from multiple sectors focus on one issue and better understand one another.
 
-### WHERE TO START
 
-**IDENTIFY CURRENT PROBLEMS**:
+***
+
 
 ### 1. Undesirable discharge characterizations (e.g. General and lower)
 
