@@ -117,16 +117,16 @@ under other federally-supported programs” -  [Commission on Care Final Report]
 
 _“I have always been self-sufficient.  I accomplished my missions.  I helped others.  I have raised kids.  I have never felt as helpless as I do now.”_
 
-*Problem*: Critical tough legal and financial decisions must be made when avoiding, or transitioning, into homelessness.  Help is needed to prioritize debt, discover life-sustaining resources, access essential services, and identify applicable veterans benefits in a way that helps to avoid or expedite recovery from homelessness.         
+**Problem**: Critical tough legal and financial decisions must be made when avoiding, or transitioning, into homelessness.  Help is needed to prioritize debt, discover life-sustaining resources, access essential services, and identify applicable veterans benefits in a way that helps to avoid or expedite recovery from homelessness.         
 
-*Current Solution*: Decisions regarding food, shelter, healthcare, financial obligations, benefits eligibility, storage, phone service, sanitation, and many other critical decisions are often made during times of crippling stress, and with no idea of how to function within a new unfamiliar reality.  The vast array of resources can overwhelm and frustrate good decision making.
+**Current Solution**: Decisions regarding food, shelter, healthcare, financial obligations, benefits eligibility, storage, phone service, sanitation, and many other critical decisions are often made during times of crippling stress, and with no idea of how to function within a new unfamiliar reality.  The vast array of resources can overwhelm and frustrate good decision making.
 
-*Need*: An interactive tool for veterans that will aid decision making on which financial obligations to maintain, and which to let go, for the best possible outcome; to identify survival and other essential resources; and to screen for available veteran-specific assistance.
+**Need**: An interactive tool for veterans that will aid decision making on which financial obligations to maintain, and which to let go, for the best possible outcome; to identify survival and other essential resources; and to screen for available veteran-specific assistance.
 
 ### 11.  Annual Point-in-Time homeless Count
 _“Some of us prefer displacement...In the street we know our purpose, to survive, that is our comfort zone.”_
 
-*Problem*: Annual point-in-time (PIT) homeless counts contribute to our understanding of the extent, nature and trends of homelessness, which counted 40,000 homeless veterans in Jan 2016, of which 13,000 were [unsheltered](https://www.va.gov/HOMELESS/pit_count.asp). 
+**Problem**: Annual point-in-time (PIT) homeless counts contribute to our understanding of the extent, nature and trends of homelessness, which counted 40,000 homeless veterans in Jan 2016, of which 13,000 were [unsheltered](https://www.va.gov/HOMELESS/pit_count.asp). 
  
 **Current Solution**: To be discovered during PIT training (21Jan17) and annual count (26Jan17).   
 
