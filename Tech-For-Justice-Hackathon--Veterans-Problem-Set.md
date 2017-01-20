@@ -13,7 +13,7 @@ If you would like to contribute or track progress in real time, please leave us 
 
 ### 1. Undesirable discharge characterizations (e.g. General and lower)
 
-**Problem**: Tens of thousands of veterans are blocked from receiving valuable treatment and compensation benefits to which they would otherwise be entitled because PTSD was not recognized at the time they separated from military service.  Policy in 2014 allows this to be remedied.   However, Discharge Review Boards (DRB) are nearly exclusively held in Washington D.C. at the member’s own travel and lodging expense if they desire a personal appearance, and can be cost-prohibitive.
+**Problem**: Tens of thousands of veterans are blocked from receiving valuable treatment and compensation benefits to which they would otherwise be entitled because PTSD was not recognized at the time they separated from military service.  Policy in 2014 allows this [to be remedied](http://www.courant.com/news/connecticut/hc-vets-discharges-ptsd-20161116-story.html).   However, Discharge Review Boards (DRB) are nearly exclusively held in Washington D.C. at the member’s own travel and lodging expense if they desire a personal appearance, and can be cost-prohibitive.
 
 **Current solution**: Since 2014, policy has allowed veterans to apply to the Discharge Review Board (DRB) for upgrades, but the program is not well known.  Applications can be by document submission or by a personal appearance (usually more favorable for the veteran) at the DRB.  Army and Air Force DRBs occasionally travel the US, but Navy, Marine and Coast Guard DRBs do not.  Further, many veterans live abroad.    
 
@@ -21,11 +21,11 @@ If you would like to contribute or track progress in real time, please leave us 
 
 ## 2. Veterans Treatment Courts (VTC)
 
-A. **Problem**: Mental health disorders and Traumatic Brain Injuries (TBI) can lead to poor outcomes for veterans and their communities.  VTCs recognize and address needs that are often unique to veterans, but do not currently include VA health coaches.  
+A. **Problem**: Mental health disorders and Traumatic Brain Injuries (TBI) can lead to poor outcomes for veterans and their communities.  [VTCs recognize](https://s3.amazonaws.com/static.nicic.gov/Library/030018.pdf) and address needs that are often unique to veterans, but do not currently include VA health coaches.  
 
 **Current solution**: VTCs integrate VA health care, such as scheduling treatment or accessing medical records, by veterans justice outreach (VJO) specialists sitting in the courtroom with the veteran, a program mentor, and the judge.
 
-**Need**: An opportunity exists to integrate VA health care into VTCs.  A VA health coach from the Office of Patient Centered Care and Cultural Transformation (OPCC&CT), could better support the veteran as part of the VA’s holistic approach to healthcare initiative.  
+**Need**: An opportunity exists to integrate VA health care into VTCs.  A [VA health coach](https://www.va.gov/patientcenteredcare/FY15AnnualNarrative/StaffFacing/OPC_Staff_Narrative_FY15-508.pdf) from the Office of Patient Centered Care and Cultural Transformation (OPCC&CT), could better support the veteran as part of the VA’s holistic approach to healthcare initiative.  
 
 B. **Problem**: Some courts are challenged to cover multiple counties and states.  These courts could benefit from an online process to increase coverage, albeit at a loss of face-to-face time with the court.  
 
@@ -45,7 +45,7 @@ _“It’s one thing to have to go fight for your country; it’s another to hav
 
 **Problem**: The records in a veteran’s Claims Folder are essential to the VA claims process.  The file is difficult for the veteran to obtain, which hinders their access to records that the VA is using to decide upon the veteran’s claim for compensation, treatment, or health care.  
 
-**Current solution**: A veteran must request the file from their regional VA office, and often must also submit a Freedom of Information Act request or employ the assistance of an attorney to do so.   
+**Current solution**: A veteran must [request the file from their regional VA office](http://www.hadit.com/requesting-your-va-c-file/), and often must also submit a Freedom of Information Act request or employ the assistance of an attorney to do so.   
 
 **Need**:  The ability for veterans to obtain their records that the VA is using to determine a veteran’s service-connected injuries and establish a veteran’s entitlement for compensation and treatment for them.
 
@@ -59,7 +59,7 @@ A. **Problem**: Families that are geographically separated and have family dispu
 
 B. **Problem**: Civil/small claims disputes in heavy military/veteran populations, which are prone to frequent geographical separation (or travel challenges due to disability), can be difficult to resolve.
 
-**Current Solution**: CourtCall exist for some participating courts.  
+**Current Solution**: [CourtCall](http://courtcall.com/what-is-courtcall/remote-appearance-platform/) exist for some participating courts.  
 
 **Need**: An online dispute process for remote participation from anywhere.  
 
@@ -73,7 +73,7 @@ A. **Problem**: Total Disability based on Individual Unemployability (TDIU) vete
 
 B. **Problem**: Veterans who are VA-rated Individual Unemployability (IU) due to their service-connected disabilities are being denied Social Security Administration (SSA) disability benefits (SSDI) because SSA considers the unemployable veteran to be capable of substantial gainful activity (SGA) under their agency’s rules.  This is because the VA uses a greater number of impairment codes to detail service-connected disabilities than the SSA does (e.g. SSA has no separate diagnosis of PTSD).  However, IU-rated veterans who need to engage in substantial gainful employment (SGE) to make financial ends meet risk losing their service-connected disability status, benefits, and the incurrence of financial hardship.  
 
-**Current Solution**: The VA provides compensation for service-connected disabilities, while the SSDI program’s purpose is to provide income replacement for disability.  SSA published a report in 2014 examining the relationship of VA and SSA disability compensation.     
+**Current Solution**: The VA provides compensation for service-connected disabilities, while the SSDI program’s purpose is to provide income replacement for disability.  SSA published a [report in 2014](https://www.ssa.gov/policy/docs/ssb/v74n3/v74n3p1.html#box1) examining the relationship of VA and SSA disability compensation.     
 
 **Need**: An unemployable veteran is an unemployable veteran.  The level of earnings being achieved prior to becoming disabled by military service to one’s country, are not likely, nor intended, to be met by VA disability compensation as income replacement.  Such disability surely warrants its own separate compensation as a basic matter of fairness.  The VA program intended to compensate veterans for their service-incurred injuries and illness is in effect being re-purposed to replace income that rightfully should be provided by the SSDI program that the veteran has paid into. 
 
@@ -91,7 +91,7 @@ _“It takes 90 days to forge a soldier.  We need a reverse boot camp for when s
 
 **Problem**: “Challenges to returning vets is also a robust topic in our focus groups.  It seems not much has changed in how veterans feel about civilian and stateside transition; from our Vietnam vets to our Afghanistan vets; especially lack of access to information when transitioning out of the service back into civilian life.  Transition Assistance Programs are sometimes too late (i.e. close to the member’s separation date) to be practical and do not have the information desired by the separating member, and are not available as a resource after separation.”
 
-**Current Solution**: There are many endeavors to bring together resources into one-stop-shop kind of websites, including the DoD/DoL/VA comprehensive National Resource Directory.  Also TAP programs may be available long before separation, but members’ approval for timely attendance is often trumped by mission needs.
+**Current Solution**: There are many endeavors to bring together resources into one-stop-shop kind of websites, including the DoD/DoL/VA comprehensive [National Resource Directory](http://www.nrd.gov/).  Also TAP programs may be available long before separation, but members’ approval for timely attendance is often trumped by mission needs.
 
 **Need**: A virtual post-separation assistant to better present the vast array of detailed and complex transition resources together in an easy to understand way that can be intuitively navigated and actioned.
 
@@ -99,9 +99,9 @@ _“It takes 90 days to forge a soldier.  We need a reverse boot camp for when s
 
 **Problem**: “Develop a process for appealing clinical decisions that
 provides veterans protections at least comparable to those afforded patients
-under other federally-supported programs” -  Commission on Care Final Report
+under other federally-supported programs” -  [Commission on Care Final Report](http://i2.cdn.turner.com/cnn/2016/images/07/05/commission-on-care_final-report_063016_1815-3-1.pdf)
 
-**Current Solution**: The Veterans Health Administration (VHA) clinical appeals process lacks (1) a defined process for the veteran to have their case heard in person, (2), provisions for an expedited review, and (3) a right to an external review.  In October 2016, VHA directive 1041 encouraged “mediation” as the first level of a clinical decision appeal, but no other guidance exist as to implementation.  This, and a later “submission of supporting arguments” are veterans’ only opportunities to be heard in the 4-stage process.
+**Current Solution**: The Veterans Health Administration (VHA) clinical appeals process lacks (1) a defined process for the veteran to have their case heard in person, (2), provisions for an expedited review, and (3) a right to an external review.  In October 2016, [VHA directive 1041](https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=3285) encouraged “mediation” as the first level of a clinical decision appeal, but no other guidance exist as to implementation.  This, and a later “submission of supporting arguments” are veterans’ only opportunities to be heard in the 4-stage process.
 
 **Need**: A mediation process for patients and their treatment teams, that supports an expedited review, and promotes a mutual interest path to an external review when needed.  An online process would save travel time for veterans living far from VHA facilities and potentially save time for VHA staff.  An asynchronous process would allow time for thoughtful and deliberate communication, and may be more conducive to clinical staff schedules.    
 
@@ -109,7 +109,7 @@ under other federally-supported programs” -  Commission on Care Final Report
 
 **Problem**: Homeless veterans need timely and relevant information to aid in accessing health care, food, shelter, weather warnings, donation distributions, mobile and similar community services.
 
-**Current Solution**: “Many homeless veterans have mobile phones and regularly access the internet.” Currently, there are no active national U.S. mobile phone apps that are designed for use by homeless veterans.
+**Current Solution**: “[Many homeless veterans have mobile phones and regularly access the internet](https://peerj.com/articles/1096/).” Currently, there are no active national U.S. mobile phone apps that are designed for use by homeless veterans.
 
 **Need**: Create app or SMS text messaging capability for homeless vets who want to know when and where resources are available. Since the need to connect to a crisis hotline and healthcare alerts are being covered by other groups (see below), it may be useful to focus on shelter, food, VA events, job fairs, as well as provide alerts for events such as unfavorable weather or mobile clinical services.    
 
