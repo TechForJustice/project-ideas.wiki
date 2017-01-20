@@ -11,7 +11,7 @@ If you would like to contribute or track progress in real time, please leave us 
 
 **IDENTIFY CURRENT PROBLEMS**:
 
-**1. Undesirable discharge characterizations (e.g. General and lower)**
+### 1. Undesirable discharge characterizations (e.g. General and lower)
 
 **Problem**: Tens of thousands of veterans are blocked from receiving valuable treatment and compensation benefits to which they would otherwise be entitled because PTSD was not recognized at the time they separated from military service.  Policy in 2014 allows this to be remedied.   However, Discharge Review Boards (DRB) are nearly exclusively held in Washington D.C. at the member’s own travel and lodging expense if they desire a personal appearance, and can be cost-prohibitive.
 
@@ -19,7 +19,7 @@ If you would like to contribute or track progress in real time, please leave us 
 
 **Need**: A need exists for an online process for remote personal appearances that would allow veterans who cannot afford to travel an opportunity to personally address DRBs.
 
-**2. Veterans Treatment Courts (VTC)**
+## 2. Veterans Treatment Courts (VTC)
 
 A. **Problem**: Mental health disorders and Traumatic Brain Injuries (TBI) can lead to poor outcomes for veterans and their communities.  VTCs recognize and address needs that are often unique to veterans, but do not currently include VA health coaches.  
 
@@ -39,7 +39,8 @@ C. **Problem**: Sensitive data is often transferred over the course of a VTC bet
 
 **Need**: Veterans need a quick and more secure way for to send/receive info.
 
-**3. Veterans access to their VA Claims Folder (C-File) to determine VA Benefits**
+### 3. Veterans access to their VA Claims Folder (C-File) to determine VA Benefits
+
 _“It’s one thing to have to go fight for your country; it’s another to have to come home and fight your country.”_
 
 **Problem**: The records in a veteran’s Claims Folder are essential to the VA claims process.  The file is difficult for the veteran to obtain, which hinders their access to records that the VA is using to decide upon the veteran’s claim for compensation, treatment, or health care.  
@@ -48,7 +49,7 @@ _“It’s one thing to have to go fight for your country; it’s another to hav
 
 **Need**:  The ability for veterans to obtain their records that the VA is using to determine a veteran’s service-connected injuries and establish a veteran’s entitlement for compensation and treatment for them.
 
-**4. Geographically-separated disputes**
+### 4. Geographically-separated disputes
 
 A. **Problem**: Families that are geographically separated and have family disputes such as divorce, child custody, contact, and maintenance. These issues can be very complex, expensive, and disadvantage service members, families, and veterans in other states or working abroad.  
 
@@ -62,7 +63,7 @@ B. **Problem**: Civil/small claims disputes in heavy military/veteran population
 
 **Need**: An online dispute process for remote participation from anywhere.  
 
-**5. Veterans deemed Unemployable and Social Security disability benefits**
+### 5. Veterans deemed Unemployable and Social Security disability benefits
 
 A. **Problem**: Total Disability based on Individual Unemployability (TDIU) veterans who apply for Social Security Disability Insurance (SSDI) must undergo examinations for service-connected conditions that have already been clinically diagnosed and determined to be disabling by the VA.  This redundancy slows the application process to allow examinations to be scheduled and performed for those conditions.  Importantly, it also risks psychological harm to TDIU veterans when diagnosis of service-connected injuries and illness that are determined to be disabling by the VA are not supported by SSDI doctors and examiners; in effect doubting the integrity of a veteran’s injuries or illness, its true impact on their employability or ability to contribute to society, and upsets any confidence that the veteran has in their treating physicians and existing diagnosis.   
 
@@ -76,7 +77,7 @@ B. **Problem**: Veterans who are VA-rated Individual Unemployability (IU) due to
 
 **Need**: An unemployable veteran is an unemployable veteran.  The level of earnings being achieved prior to becoming disabled by military service to one’s country, are not likely, nor intended, to be met by VA disability compensation as income replacement.  Such disability surely warrants its own separate compensation as a basic matter of fairness.  The VA program intended to compensate veterans for their service-incurred injuries and illness is in effect being re-purposed to replace income that rightfully should be provided by the SSDI program that the veteran has paid into. 
 
-**6. Will preparation**
+### 6. Will preparation
 
 **Problem**: The US Dept of Veteran Affairs provides a no-cost online will preparation service for beneficiaries of certain Servicemember Group Life Insurance (SGLI) and Veterans Group Life Insurance (VGLI) plans in order “to quickly and easily prepare a will without an attorney,” but does not extend the benefit to the actual veteran. 
 
@@ -84,7 +85,7 @@ B. **Problem**: Veterans who are VA-rated Individual Unemployability (IU) due to
 
 **Need: A free online will preparation service for veterans.**
 
-**7. Post-Separation Transition**
+### 7. Post-Separation Transition
 
 _“It takes 90 days to forge a soldier.  We need a reverse boot camp for when soldiers return.”_
 
@@ -94,7 +95,7 @@ _“It takes 90 days to forge a soldier.  We need a reverse boot camp for when s
 
 **Need**: A virtual post-separation assistant to better present the vast array of detailed and complex transition resources together in an easy to understand way that can be intuitively navigated and actioned.
 
-**8. Appealing Clinical Decisions**
+### 8. Appealing Clinical Decisions
 
 **Problem**: “Develop a process for appealing clinical decisions that
 provides veterans protections at least comparable to those afforded patients
@@ -104,7 +105,7 @@ under other federally-supported programs” -  Commission on Care Final Report
 
 **Need**: A mediation process for patients and their treatment teams, that supports an expedited review, and promotes a mutual interest path to an external review when needed.  An online process would save travel time for veterans living far from VHA facilities and potentially save time for VHA staff.  An asynchronous process would allow time for thoughtful and deliberate communication, and may be more conducive to clinical staff schedules.    
 
-**9.  Mobile Technology for Homeless Veterans**
+### 9.  Mobile Technology for Homeless Veterans
 
 **Problem**: Homeless veterans need timely and relevant information to aid in accessing health care, food, shelter, weather warnings, donation distributions, mobile and similar community services.
 
@@ -112,7 +113,8 @@ under other federally-supported programs” -  Commission on Care Final Report
 
 **Need**: Create app or SMS text messaging capability for homeless vets who want to know when and where resources are available. Since the need to connect to a crisis hotline and healthcare alerts are being covered by other groups (see below), it may be useful to focus on shelter, food, VA events, job fairs, as well as provide alerts for events such as unfavorable weather or mobile clinical services.    
 
-**10. Targeted Financial/Legal Help for Veterans Facing Imminent Homelessness**
+### 10. Targeted Financial/Legal Help for Veterans Facing Imminent Homelessness
+
 _“I have always been self-sufficient.  I accomplished my missions.  I helped others.  I have raised kids.  I have never felt as helpless as I do now.”_
 
 *Problem*: Critical tough legal and financial decisions must be made when avoiding, or transitioning, into homelessness.  Help is needed to prioritize debt, discover life-sustaining resources, access essential services, and identify applicable veterans benefits in a way that helps to avoid or expedite recovery from homelessness.         
@@ -121,7 +123,7 @@ _“I have always been self-sufficient.  I accomplished my missions.  I helped o
 
 *Need*: An interactive tool for veterans that will aid decision making on which financial obligations to maintain, and which to let go, for the best possible outcome; to identify survival and other essential resources; and to screen for available veteran-specific assistance.
 
-**11.  Annual Point-in-Time homeless Count**
+### 11.  Annual Point-in-Time homeless Count
 _“Some of us prefer displacement...In the street we know our purpose, to survive, that is our comfort zone.”_
 
 *Problem*: Annual point-in-time (PIT) homeless counts contribute to our understanding of the extent, nature and trends of homelessness, which counted 40,000 homeless veterans in Jan 2016, of which 13,000 were [unsheltered](https://www.va.gov/HOMELESS/pit_count.asp). 
@@ -133,4 +135,3 @@ _“Some of us prefer displacement...In the street we know our purpose, to survi
 This is the bare bones of the problem set, for more info click here. 
 
 To see our list of current projects, [click here](https://github.com/TechForJustice/project-ideas/issues). 
-
