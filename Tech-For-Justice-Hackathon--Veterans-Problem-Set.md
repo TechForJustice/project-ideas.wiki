@@ -83,7 +83,7 @@ B. **Problem**: Veterans who are VA-rated Individual Unemployability (IU) due to
 
 **Current Solution**: After answering a series of straightforward questions, the beneficiary will receive a legal will, valid in all states, ready to print and sign. The service is handled by FinancialPointPlus.com, and requires an 8-digit insurance claim number to access the service. However, claim numbers are not issued until the servicemember or veteran dies. Effectively, the veteran’s death unlocks the VA benefit of a free online will preparation service for the veteran’s beneficiaries upon the veteran’s death, but the benefit is never made available for the actual veteran, nor their beneficiaries, while the veteran is living.  Prudential, who is behind the financial Point Plus.com, confirmed that the benefit is available for beneficiaries after the veterans death, but the benefit is not available to service members or veterans.
 
-**Need: A free online will preparation service for veterans.**
+**Need**: A free online will preparation service for veterans.
 
 ### 7. Post-Separation Transition
 
