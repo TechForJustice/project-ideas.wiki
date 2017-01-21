@@ -132,6 +132,6 @@ _“Some of us prefer displacement...In the street we know our purpose, to survi
 
 **Need**: The process might be improved by a tool to automate or assist the annual national count, and include readily available veteran-specific housing and social service solutions.
 
-This is the bare bones of the problem set, for more info [click here](https://drive.google.com/file/d/0B5gChf_3-fa5WWN1TFJqWHhJSk0/view?usp=sharing). 
+### This is the bare bones of the problem set, for more info [click here](https://drive.google.com/file/d/0B5gChf_3-fa5WWN1TFJqWHhJSk0/view?usp=sharing). 
 
-To see our list of current projects, [click here](https://github.com/TechForJustice/project-ideas/issues). 
+### To see our list of current projects, [click here](https://github.com/TechForJustice/project-ideas/issues). 
