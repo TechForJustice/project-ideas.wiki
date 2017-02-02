@@ -15,11 +15,11 @@ The problem set was constructed from four focus group sessions and from intervie
 
 _"I was raped by another officer and hospitalized for two weeks with broken ribs, shoulder, arm, lacerations, dislocated jaw, and concussions.  My last memory was the sound of the surgical tray and instruments hitting the floor as I was slammed to the wall.  The Army quickly separated me, my life fell apart and now I have no home."_
 
-**Problem**:MST is [under reported](http://www.apa.org/news/press/releases/2015/11/military-sexual-trauma.aspx) due to stigma, myths and feelings of helplessness. It is a particular problem with female homeless veterans, with [75 percent](https://veterans.house.gov/witness-testimony/joy-j-ilem-14) being identified as victims of MST.  These women have greater incidents of PTSD than other female combat veterans and are less likely to get help.  The number of female homeless veterans doubled during the first decade of Operation Enduring Freedom.  
+**Problem**: MST is [under reported](http://www.apa.org/news/press/releases/2015/11/military-sexual-trauma.aspx) due to stigma, myths and feelings of helplessness. It is a particular problem with female homeless veterans, with [75 percent](https://veterans.house.gov/witness-testimony/joy-j-ilem-14) being identified as victims of MST.  These women have greater incidents of PTSD than other female combat veterans and are less likely to get help.  The number of female homeless veterans doubled during the first decade of Operation Enduring Freedom.  
 
 **Current Solution**: There are many efforts among agencies, to promote prevention, response and screening for MST.  The Department of Veterans Affairs (VA) views MST as “an experience” rather than a “diagnosis” and offer free treatment of medical conditions resulting from MST, regardless of service-connection, for those victims who come forward.  Also, [virtual reality](http://news.emory.edu/stories/2015/06/virtual_reality_therapy_military_sexual_trauma/) is being used to treat MST victims. 
 
-**Need**:Online interactive process to anonymously explore reporting options, case reception, validity, targeted resources, obtain counselling, join support groups, build confidence and consider the pros/cons of moving past anonymity to unrestricted reporting.   
+**Need**: Online interactive process to anonymously explore reporting options, case reception, validity, targeted resources, obtain counselling, join support groups, build confidence and consider the pros/cons of moving past anonymity to unrestricted reporting.   
 
 ### 2. Undesirable discharge characterizations (e.g. General and lower)
 
@@ -33,7 +33,7 @@ _“Three months into my tour in Afghanistan, my lieutenant was killed by an Afg
 
 ## 3. Veterans Treatment Courts (VTC)
 
-_“We go into the service vetted, drug free and healthy.  We carry our experiences back into the civilian world.  Some adjust and some can’t.”  _
+_“We go into the service vetted, drug free and healthy.  We carry our experiences back into the civilian world.  Some adjust and some can’t.”_
 
 A. **Problem**: Mental health disorders and Traumatic Brain Injuries (TBI) can lead to poor outcomes for veterans and their communities.  [VTCs](https://s3.amazonaws.com/static.nicic.gov/Library/030018.pdf) recognize and address needs that are often unique to veterans, yet some courts are challenged to cover multiple counties and states.  These courts could benefit from an online process to increase coverage, albeit at a loss of face-to-face time with the court.  
 
@@ -71,7 +71,7 @@ _“The VA says I can’t work.  Social Security says I can.  It is a dilemma, b
 
 A. **Problem**: Veterans who are rated by the VA as Individual Unemployability (IU) and unable to engage in substantial gainful employment (SGE) due to their service-connected disabilities are being denied Social Security Administration (SSA) disability benefits (SSDI) because SSA considers the unemployable veteran to be capable of substantial gainful activity (SGA) under their agency’s rules.  This inconsistency across agencies is because the VA uses a greater number of impairment codes to detail service-connected disabilities than the SSA does (e.g. SSA has no separate diagnosis of PTSD).  Veterans rated IU who engage in SGE to make ends meet risk losing their service-connected disability status, any related benefits, and incurring financial hardship.  
 
-**Current solution**:The VA provides compensation for service-connected disabilities, while the SSDI program’s purpose is to provide income replacement for disability.  SSA published a [report in 2014](https://www.ssa.gov/policy/docs/ssb/v74n3/v74n3p1.html#box1) examining the relationship of VA and SSA disability compensation.  The VA program intended to compensate veterans for their service-incurred injuries and illness is in effect being repurposed to replace income that rightfully should be provided by the SSDI program, which the veteran has paid into.
+**Current solution**: The VA provides compensation for service-connected disabilities, while the SSDI program’s purpose is to provide income replacement for disability.  SSA published a [report in 2014](https://www.ssa.gov/policy/docs/ssb/v74n3/v74n3p1.html#box1) examining the relationship of VA and SSA disability compensation.  The VA program intended to compensate veterans for their service-incurred injuries and illness is in effect being repurposed to replace income that rightfully should be provided by the SSDI program, which the veteran has paid into.
 
 **Need**: A tool to best articulate the veterans VA-rated impairments in a way that aligns to SSA’s listing of impairments and meets their evidentiary requirements.  
 
@@ -83,7 +83,7 @@ B. **Problem**: Total Disability based on Individual Unemployability (TDIU) vete
 
 ### 7. Will preparation
 
-_“I appreciate that my children will be able to prepare their own wills online for free after I die.  But it is baffling that I, the veteran, do not have that benefit.” _ 
+_“I appreciate that my children will be able to prepare their own wills online for free after I die.  But it is baffling that I, the veteran, do not have that benefit.”_ 
 
 **Problem**: The US Dept of Veteran Affairs provides a no-cost online will preparation service for beneficiaries of certain Servicemember Group Life Insurance (SGLI) and Veterans Group Life Insurance (VGLI) plans in order “to quickly and easily prepare a will without an attorney,” but does not extend the benefit to the actual veteran. 
 
@@ -103,7 +103,7 @@ _“It takes 90 days to forge a soldier.  We need a reverse boot camp for when s
 
 ### 9. Appealing VHA clinical decisions
 
-_“I went to the emergency room for kidney stones and was committed to the psych ward for three days.  They accused me of using MST to get ahead on the waiting list for surgery.  I had to obtain surgery privately.” _ 
+_“I went to the emergency room for kidney stones and was committed to the psych ward for three days.  They accused me of using MST to get ahead on the waiting list for surgery.  I had to obtain surgery privately.”_ 
 
 **Problem**: “Develop a process for appealing clinical decisions that
 provides veterans protections at least comparable to those afforded patients
@@ -115,7 +115,7 @@ under other federally-supported programs” -  [Commission on Care Final Report]
 
 ### 10.  Mobile Technology for Homeless Veterans
 
-_“When we go for help, we just get stonewalled and lied to.  Make info available to help them and make it simple for us to understand.” _
+_“When we go for help, we just get stonewalled and lied to.  Make info available to help them and make it simple for us to understand.”_
 
 **Problem**: Homeless veterans need timely and relevant information to aid in accessing health care, food, shelter, weather warnings, donation distributions, mobile and similar community services.
 
