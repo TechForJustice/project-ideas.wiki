@@ -13,7 +13,7 @@ The problem set was constructed from four focus group sessions and from intervie
 
 ### 1. Military Sexual Trauma (MST)
 
-_"I was raped by another officer and hospitalized for two weeks with broken ribs, shoulder, arm, lacerations, dislocated jaw, and concussions.  My last memory was the sound of the surgical tray and instruments hitting the floor as I was slammed to the wall.  The Army quickly separated me, my life fell apart and now I have no home." _
+_"I was raped by another officer and hospitalized for two weeks with broken ribs, shoulder, arm, lacerations, dislocated jaw, and concussions.  My last memory was the sound of the surgical tray and instruments hitting the floor as I was slammed to the wall.  The Army quickly separated me, my life fell apart and now I have no home."_
 
 **Problem**:MST is [under reported](http://www.apa.org/news/press/releases/2015/11/military-sexual-trauma.aspx) due to stigma, myths and feelings of helplessness. It is a particular problem with female homeless veterans, with [75 percent](https://veterans.house.gov/witness-testimony/joy-j-ilem-14) being identified as victims of MST.  These women have greater incidents of PTSD than other female combat veterans and are less likely to get help.  The number of female homeless veterans doubled during the first decade of Operation Enduring Freedom.  
 
