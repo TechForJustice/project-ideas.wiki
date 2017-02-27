@@ -153,6 +153,95 @@ _“We need work. We need a mission.”_
 
 **Need**: Find jobs for veterans that employ their military leadership skills
 
-### This is the bare bones of the problem set, for more info [click here](https://docs.google.com/document/d/1uvl4LXvq2xXMQpxUz0lUDvZ8AWHNGuB5xwSrFJewkc8/edit?usp=sharing). 
-
 ### To see our list of current projects, [click here](https://github.com/TechForJustice/project-ideas/issues). 
+
+###Bibliography###
+*Currently being updated
+
+1. MILITARY SEXUAL TRAUMA
+_Journalism_
+[The Path Home for Women Veterans](http://www.huffingtonpost.com/entry/the-path-home-for-women-veterans_us_58a39b8be4b0cd37efcfee6c) (Feb 21, 2017)
+
+[Camaraderie Offsets Trauma for Women Veterans](http://www.huffingtonpost.com/entry/camaraderie-offsets-trauma-for-women-veterans_us_589bd6e2e4b0985224db5da0) (Feb 14, 2017)
+
+[What Happens When a Rape Goes Unreported](https://www.nytimes.com/2017/02/04/opinion/sunday/what-happens-when-a-rape-goes-unreported.html?_r=1) (Feb 4, 2017)
+[ G.I. Jane Needs a Place to Sleep](http://www.huffingtonpost.com/entry/587d14dce4b077a19d181007?timestamp=1485927785845) (Feb 1, 2017)
+
+[‘It Savaged My Life’: Military Sexual Assault Survivors Fighting to Become Visible](https://www.theguardian.com/society/2016/oct/11/military-sexual-assault-survivors-epidemic) (Oct 11, 2016)
+
+[ Taking Military Sexual Trauma Seriously](https://www.theatlantic.com/politics/archive/2016/09/women-vets-and-mst/498866/) (Sep 13, 2016)
+
+_Academic Publications & Blogs_
+
+[Differential Risk for Homelessness for Male and Female Veterans With a Positive Screen for Military Sexual Trauma](http://jamanetwork.com/journals/jamapsychiatry/article-abstract/2515956) (June 2016)
+
+[Military Sexual Trauma: Prevalent and Undertreated](http://www.apa.org/news/press/releases/2015/11/military-sexual-trauma.aspx) (Nov 3, 2015)
+
+[Researchers Study Virtual Reality Exposure Therapy to Treat Military Sexual Trauma-Related PTSD](http://news.emory.edu/stories/2015/06/virtual_reality_therapy_military_sexual_trauma/) (June 24, 2015)
+[ Mindfulness-Based Stress Reduction for Veterans Exposed to Military Sexual Trauma: Rationale and Implementation Considerations](http://militarymedicine.amsus.org/doi/pdf/10.7205/MILMED-D-14-00448) (June 2015)
+
+_Government and Policy Institute Resources_
+
+[Do You Really Expect Me to Get MST Care in a VA Where Everyone is Male?](http://www.dtic.mil/get-tr-doc/pdf?AD=ADA624654) Innovative Delivery of Evidence-Based Psychotherapy to Women with Military Sexual Trauma
+
+_Websites_
+
+[Military Sexual Trauma: An Uphill Battle for VA Disability Compensation ](https://veterans.house.gov/witness-testimony/joy-j-ilem-14)
+
+_Infographics, Maps, & Statistics_
+
+[Coming Out of the Shadows ](https://public.tableau.com/profile/lilygc#!/vizhome/ComingOutoftheShadows-WomenVetsandHomelessness/MapboxMapBG)-- U.S. Women Veterans and Periods of Homelessness After Military Service
+
+[Facts on United States Military Sexual Violence](http://protectourdefenders.com/downloads/MST_Fact_Sheet_160916.pdf)
+
+_Videos_
+
+[The Invisible War](http://www.pbs.org/independentlens/films/invisible-war/) (PBS - Independent Lens, 2012)
+
+[Service: When Women Come Marching Home](http://servicethefilm.com/) (2011)
+
+2. UNDESIRABLE DISCHARGE CHARACTERIZATIONS
+
+[Connecticut to Help PTSD Vets Upgrade ‘Bad Paper’ Discharges ](http://www.courant.com/news/connecticut/hc-vets-discharges-ptsd-20161116-story.html)(Nov 16, 2016)
+
+3. VETERANS TREATMENT COURTS
+
+[Veterans Treatment Courts: A Second Chance for Vets Who Have Lost Their Way](https://s3.amazonaws.com/static.nicic.gov/Library/030018.pdf)
+
+4. VETERANS ACCESS TO THEIR VA CLAIMS FOLDER (C-FILE) TO DETERMINE BENEFITS
+
+[Requesting A Copy of Your VA Claims Folder (C-File)](https://www.hadit.com/requesting-your-va-c-file/)
+
+5. GEOGRAPHICALLY-SEPARATED DISPUTES
+
+[Court Call - Remote Appearance Platform](https://courtcall.com/what-is-courtcall/remote-appearance-platform/)
+
+6. VETERANS DEEMED UNEMPLOYABLE BY VA DENIED SOCIAL SECURITY BENEFITS
+
+[Veterans Who Apply for Social Security Disabled-Worker Benefits After Receiving a Department of Veterans Affairs Rating of “Total Disability” for Service-Connected Impairments: Characteristics and Outcomes](https://www.ssa.gov/policy/docs/ssb/v74n3/v74n3p1.html#box1)
+
+7. WILL PREPARATION
+
+8. POST-SEPARATION TRANSITION
+
+[National Resource Directory](https://www.nrd.gov/)
+
+9. APPEALING VHA CLINICAL DECISIONS
+
+[Commission on Care: Final Report](http://i2.cdn.turner.com/cnn/2016/images/07/05/commission-on-care_final-report_063016_1815-3-1.pdf)
+
+[VHA Directive 1041](https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=3285)
+
+10. MOBILE TECHNOLOGY FOR HOMELESS VETERANS
+
+[Preliminary needs assessment of mobile technology use for healthcare among homeless veterans](https://peerj.com/articles/1096/)
+
+11. TARGETED FINANCIAL/LEGAL HELP FOR VETERANS FACING IMMINENT HOMELESSNESS
+
+12. ANNUAL POINT-IN-TIME HOMELESS COUNT
+
+[Homeless Veterans Point in Time (PIT) Count](https://www.va.gov/HOMELESS/pit_count.asp)
+13. VETERAN EMPLOYMENT
+
+[Bogus Benefit? Frustration With USAJOBS](http://www.military.com/veteran-jobs/search/2016/02/23/usajobs-federal-job-problems-for-veterans.html)
+
