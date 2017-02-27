@@ -158,7 +158,7 @@ _“We need work. We need a mission.”_
 ###Bibliography###
 *Currently being updated
 
-1. MILITARY SEXUAL TRAUMA
+1.MILITARY SEXUAL TRAUMA
 
 _Journalism_
 
@@ -204,48 +204,49 @@ _Videos_
 
 [Service: When Women Come Marching Home](http://servicethefilm.com/) (2011)
 
-2. UNDESIRABLE DISCHARGE CHARACTERIZATIONS
+2.UNDESIRABLE DISCHARGE CHARACTERIZATIONS
 
 [Connecticut to Help PTSD Vets Upgrade ‘Bad Paper’ Discharges ](http://www.courant.com/news/connecticut/hc-vets-discharges-ptsd-20161116-story.html)(Nov 16, 2016)
 
-3. VETERANS TREATMENT COURTS
+3.VETERANS TREATMENT COURTS
 
 [Veterans Treatment Courts: A Second Chance for Vets Who Have Lost Their Way](https://s3.amazonaws.com/static.nicic.gov/Library/030018.pdf)
 
-4. VETERANS ACCESS TO THEIR VA CLAIMS FOLDER (C-FILE) TO DETERMINE BENEFITS
+4.VETERANS ACCESS TO THEIR VA CLAIMS FOLDER (C-FILE) TO DETERMINE BENEFITS
 
 [Requesting A Copy of Your VA Claims Folder (C-File)](https://www.hadit.com/requesting-your-va-c-file/)
 
-5. GEOGRAPHICALLY-SEPARATED DISPUTES
+5.GEOGRAPHICALLY-SEPARATED DISPUTES
 
 [Court Call - Remote Appearance Platform](https://courtcall.com/what-is-courtcall/remote-appearance-platform/)
 
-6. VETERANS DEEMED UNEMPLOYABLE BY VA DENIED SOCIAL SECURITY BENEFITS
+6.VETERANS DEEMED UNEMPLOYABLE BY VA DENIED SOCIAL SECURITY BENEFITS
 
 [Veterans Who Apply for Social Security Disabled-Worker Benefits After Receiving a Department of Veterans Affairs Rating of “Total Disability” for Service-Connected Impairments: Characteristics and Outcomes](https://www.ssa.gov/policy/docs/ssb/v74n3/v74n3p1.html#box1)
 
-7. WILL PREPARATION
+7.WILL PREPARATION
 
-8. POST-SEPARATION TRANSITION
+8.POST-SEPARATION TRANSITION
 
 [National Resource Directory](https://www.nrd.gov/)
 
-9. APPEALING VHA CLINICAL DECISIONS
+9.APPEALING VHA CLINICAL DECISIONS
 
 [Commission on Care: Final Report](http://i2.cdn.turner.com/cnn/2016/images/07/05/commission-on-care_final-report_063016_1815-3-1.pdf)
 
 [VHA Directive 1041](https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=3285)
 
-10. MOBILE TECHNOLOGY FOR HOMELESS VETERANS
+10.MOBILE TECHNOLOGY FOR HOMELESS VETERANS
 
 [Preliminary needs assessment of mobile technology use for healthcare among homeless veterans](https://peerj.com/articles/1096/)
 
-11. TARGETED FINANCIAL/LEGAL HELP FOR VETERANS FACING IMMINENT HOMELESSNESS
+11.TARGETED FINANCIAL/LEGAL HELP FOR VETERANS FACING IMMINENT HOMELESSNESS
 
-12. ANNUAL POINT-IN-TIME HOMELESS COUNT
+12.ANNUAL POINT-IN-TIME HOMELESS COUNT
 
 [Homeless Veterans Point in Time (PIT) Count](https://www.va.gov/HOMELESS/pit_count.asp)
-13. VETERAN EMPLOYMENT
+
+13.VETERAN EMPLOYMENT
 
 [Bogus Benefit? Frustration With USAJOBS](http://www.military.com/veteran-jobs/search/2016/02/23/usajobs-federal-job-problems-for-veterans.html)
 
