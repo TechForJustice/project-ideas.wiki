@@ -159,12 +159,15 @@ _“We need work. We need a mission.”_
 *Currently being updated
 
 1. MILITARY SEXUAL TRAUMA
+
 _Journalism_
+
 [The Path Home for Women Veterans](http://www.huffingtonpost.com/entry/the-path-home-for-women-veterans_us_58a39b8be4b0cd37efcfee6c) (Feb 21, 2017)
 
 [Camaraderie Offsets Trauma for Women Veterans](http://www.huffingtonpost.com/entry/camaraderie-offsets-trauma-for-women-veterans_us_589bd6e2e4b0985224db5da0) (Feb 14, 2017)
 
 [What Happens When a Rape Goes Unreported](https://www.nytimes.com/2017/02/04/opinion/sunday/what-happens-when-a-rape-goes-unreported.html?_r=1) (Feb 4, 2017)
+
 [ G.I. Jane Needs a Place to Sleep](http://www.huffingtonpost.com/entry/587d14dce4b077a19d181007?timestamp=1485927785845) (Feb 1, 2017)
 
 [‘It Savaged My Life’: Military Sexual Assault Survivors Fighting to Become Visible](https://www.theguardian.com/society/2016/oct/11/military-sexual-assault-survivors-epidemic) (Oct 11, 2016)
@@ -178,6 +181,7 @@ _Academic Publications & Blogs_
 [Military Sexual Trauma: Prevalent and Undertreated](http://www.apa.org/news/press/releases/2015/11/military-sexual-trauma.aspx) (Nov 3, 2015)
 
 [Researchers Study Virtual Reality Exposure Therapy to Treat Military Sexual Trauma-Related PTSD](http://news.emory.edu/stories/2015/06/virtual_reality_therapy_military_sexual_trauma/) (June 24, 2015)
+
 [ Mindfulness-Based Stress Reduction for Veterans Exposed to Military Sexual Trauma: Rationale and Implementation Considerations](http://militarymedicine.amsus.org/doi/pdf/10.7205/MILMED-D-14-00448) (June 2015)
 
 _Government and Policy Institute Resources_
